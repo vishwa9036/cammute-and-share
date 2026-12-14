@@ -1,0 +1,10 @@
+{
+  "name": "Remix CommuteShare – Smart Real-Time Ride Matching",
+  "description": "Full-stack intelligent ride-sharing platform with smart route matching, live OpenStreetMap tracking, real-time Socket.IO updates, multi-language support, rewards, and admin governance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
